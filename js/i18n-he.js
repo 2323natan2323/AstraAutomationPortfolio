@@ -20,7 +20,7 @@ window.I18N.he = {
   "common.back": "חזרה לראש העמוד",
 
   "meta.home.title": "נתן שור | ASTRA · אוטומציה לבדיקות תוכנה",
-  "meta.home.desc": "הפורטפוליו של נתן שור, QA Engineer עם כשנתיים ניסיון בבדיקות תוכנה. כולל את ASTRA, פרויקט אוטומציה לבדיקת הזמנת טיסות שפיתח ב-C#‎, ב-.NET וב-Playwright.",
+  "meta.home.desc": "הפורטפוליו של נתן שור, QA Engineer עם שנתיים ניסיון בבדיקות תוכנה. כולל את ASTRA, פרויקט אוטומציה לבדיקת הזמנת טיסות שפיתח ב-C#‎, ב-.NET וב-Playwright.",
   "meta.experience.title": "ניסיון וכישורים | נתן שור",
   "meta.experience.desc": "ניסיון מעשי בבדיקות תוכנה, טכנולוגיות אוטומציה ופיתוח בסיוע AI.",
   "meta.about.title": "אודות | נתן שור",
@@ -76,7 +76,7 @@ window.I18N.he = {
 
 
   "hero.name": "נתן <em>שור</em>",
-  "hero.role": "QA Engineer עם כשנתיים ניסיון בבדיקות תוכנה,<span class=\"role__focus\">מתמקד בפיתוח אוטומציה</span>",
+  "hero.role": "QA Engineer עם שנתיים ניסיון בבדיקות תוכנה,<span class=\"role__focus\">מתמקד בפיתוח אוטומציה</span>",
   "hero.lead": "במסגרת העבודה בדקתי תהליכי הזמנה מורכבים, חקרתי תקלות וביצעתי בדיקות <bdi dir=\"ltr\">Regression</bdi>. הניסיון הזה הוביל אותי ליזום ולבנות את <bdi dir=\"ltr\">ASTRA</bdi> ב-<bdi dir=\"ltr\">C#</bdi> וב-<bdi dir=\"ltr\">.NET</bdi>, בסיוע כלי <bdi dir=\"ltr\">AI</bdi>.",
   "hero.cta.contact": "יצירת קשר",
   "hero.cta.work": "הכירו את <bdi dir=\"ltr\">ASTRA</bdi>",
@@ -179,7 +179,7 @@ window.I18N.he = {
 
 
   "exp.role": "QA Engineer",
-  "exp.role.t": "כשנתיים",
+  "exp.role.t": "שנתיים",
   "exp.role.d": "מערכות הזמנת טיסות וחבילות נופש, במספר מותגים ואתרים",
   "exp.w1": "בדיקות מקצה לקצה של תהליכי הזמנה: חיפוש, בחירת טיסה, פרטי נוסעים, שירותים נלווים ותשלום.",
   "exp.w2": "בדיקות רגרסיה, פונקציונליות ו-<bdi dir=\"ltr\">UI</bdi> בסביבות <bdi dir=\"ltr\">Test</bdi>, <bdi dir=\"ltr\">Stage</bdi> ו-<bdi dir=\"ltr\">Production</bdi>, לקראת שחרורי גרסאות.",
@@ -228,7 +228,7 @@ window.I18N.he = {
   "sk.g.5": "אנגלית ברמה מצוינת",
 
 
-  "ab.p.1.n": "כשנתיים",
+  "ab.p.1.n": "שנתיים",
   "ab.p.1.t": "בדיקות תוכנה של מערכות הזמנה",
   "ab.p.1.d": "טיסות וטיסה + מלון, רגרסיה, חקירת תקלות וסביבות Test, Stage ו-Production.",
   "ab.p.2.n": "<bdi dir=\"ltr\">ASTRA</bdi>",
@@ -321,7 +321,7 @@ window.I18N.he = {
   "ab.kicker": "אודות",
   "ab.title": "הדרך שלי מ-<bdi dir=\"ltr\">QA</bdi> לפיתוח <em>אוטומציה</em>",
   "ab.sub": "נתן שור, מחפש את התפקיד הבא ב-<bdi dir=\"ltr\" class=\"nw\">QA Automation Engineering</bdi>.",
-  "ab.intro": "אני נתן שור מקריית ביאליק, <bdi dir=\"ltr\">QA Engineer</bdi> עם כשנתיים ניסיון בבדיקות <bdi dir=\"ltr\">E2E</bdi> של מערכות להזמנת טיסות וחבילות נופש.",
+  "ab.intro": "אני נתן שור מקריית ביאליק, <bdi dir=\"ltr\">QA Engineer</bdi> עם שנתיים ניסיון בבדיקות <bdi dir=\"ltr\">E2E</bdi> של מערכות להזמנת טיסות וחבילות נופש.",
   "ab.story.kicker": "הסיפור שלי",
   "ab.story.title": "איך הגעתי מ-<bdi dir=\"ltr\">QA</bdi> <em>לאוטומציה</em>",
   "tl.2.t": "מדעי המחשב, וחשיבה מחדש",

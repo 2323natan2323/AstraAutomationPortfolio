@@ -159,7 +159,7 @@ try {
   group("direction");
   for (const l of LANGS) { const ctx = await newCtx(); const pg = await open(ctx, "index", `?lang=${l}`);
     const hero = await pg.innerText(".hero--person");
-    ok(`${l}: hero states about two years of testing experience, the automation focus, and offers ASTRA first`, (l === "he" ? /כשנתיים ניסיון בבדיקות תוכנה/.test(hero) && /מתמקד בפיתוח אוטומציה/.test(hero) : /about two years/.test(hero) && /building automation/.test(hero)) && !/בדרך לאוטומציה|moving into/.test(hero) && (await pg.locator(".hero .btn--grad").getAttribute("href")) === "#astra" && (await pg.locator('.hero a[href="#contact"]').count()) === 1);
+    ok(`${l}: hero states about two years of testing experience, the automation focus, and offers ASTRA first`, (l === "he" ? /עם שנתיים ניסיון בבדיקות תוכנה/.test(hero) && /מתמקד בפיתוח אוטומציה/.test(hero) : /about two years/.test(hero) && /building automation/.test(hero)) && !/בדרך לאוטומציה|moving into/.test(hero) && (await pg.locator(".hero .btn--grad").getAttribute("href")) === "#astra" && (await pg.locator('.hero a[href="#contact"]').count()) === 1);
     ok(`${l}: hero uses the real portrait inside a cropping frame`, (await pg.locator("#portrait .portrait__frame img").count()) === 1 && (await pg.locator("#portrait .portrait__cap").count()) === 0);
     const all = (await pg.locator("#astra, #project, #demo, #action, #story").allInnerTexts()).join(" ");
     ok(`${l}: ASTRA is never described as flight + hotel or travel booking automation`, !/ASTRA[^.]{0,120}(hotel|מלון)/i.test(all) && !/travel booking|הזמנות נסיעות/.test(all));
