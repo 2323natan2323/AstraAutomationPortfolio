@@ -18,7 +18,7 @@ window.I18N.en = {
   "common.back": "Back to top",
 
   "meta.home.title": "Natan Shor | ASTRA · QA Automation",
-  "meta.home.desc": "Natan Shor's portfolio, a QA Engineer with about two years of experience in software testing. Includes ASTRA, an automation project for testing flight bookings, developed in C#, .NET and Playwright.",
+  "meta.home.desc": "Natan Shor's portfolio, a QA Engineer with two years of experience in software testing. Includes ASTRA, an automation project for testing flight bookings, developed in C#, .NET and Playwright.",
   "meta.experience.title": "Experience & Skills | Natan Shor",
   "meta.experience.desc": "Hands-on QA experience, automation technologies and AI-assisted development.",
   "meta.about.title": "About | Natan Shor",
@@ -74,7 +74,7 @@ window.I18N.en = {
 
 
   "hero.name": "Natan <em>Shor</em>",
-  "hero.role": "QA Engineer with about two years of experience in software testing,<span class=\"role__focus\">focused on building automation</span>",
+  "hero.role": "QA Engineer with two years of experience in software testing,<span class=\"role__focus\">focused on building automation</span>",
   "hero.lead": "At work I tested complex booking flows, investigated defects and ran Regression tests. That experience led me to initiate and build ASTRA in C# and .NET, with the help of AI tools.",
   "hero.cta.contact": "Contact me",
   "hero.cta.work": "Meet ASTRA",
@@ -177,7 +177,7 @@ window.I18N.en = {
 
 
   "exp.role": "QA Engineer",
-  "exp.role.t": "About two years",
+  "exp.role.t": "Two years",
   "exp.role.d": "Flight and holiday package booking systems, across several brands and sites",
   "exp.w1": "End to end testing of booking flows: search, flight selection, passenger details, extra services and payment.",
   "exp.w2": "Regression, functional and UI testing in Test, Stage and Production environments, ahead of releases.",
@@ -226,7 +226,7 @@ window.I18N.en = {
   "sk.g.5": "English, excellent",
 
 
-  "ab.p.1.n": "About 2 years",
+  "ab.p.1.n": "2 years",
   "ab.p.1.t": "Software testing of booking systems",
   "ab.p.1.d": "Flights and flight + hotel, regression, defect investigation, and Test, Stage and Production environments.",
   "ab.p.2.n": "ASTRA",
@@ -319,7 +319,7 @@ window.I18N.en = {
   "ab.kicker": "About Natan",
   "ab.title": "My path from QA to building <em>automation</em>",
   "ab.sub": "Natan Shor, looking for the next role in QA Automation Engineering.",
-  "ab.intro": "I'm Natan Shor from Kiryat Bialik, a QA Engineer with about two years of experience in E2E testing of systems for booking flights and holiday packages.",
+  "ab.intro": "I'm Natan Shor from Kiryat Bialik, a QA Engineer with two years of experience in E2E testing of systems for booking flights and holiday packages.",
   "ab.story.kicker": "My story",
   "ab.story.title": "How I got from QA <em>to automation</em>",
   "tl.2.t": "Computer science, and a rethink",
