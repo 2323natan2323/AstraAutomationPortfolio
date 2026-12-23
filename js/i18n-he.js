@@ -362,7 +362,7 @@ window.I18N.he = {
 
   /* contact + footer */
   "contact.title": "נדבר על ההזדמנות הבאה?",
-  "contact.sub": "אני מחפש תפקיד <bdi dir=\"ltr\">QA Automation Engineer</bdi>. אשמח לשמוע על <span class=\"nw\">משרות מתאימות.</span>",
+  "contact.sub": "אני מחפש תפקיד <bdi dir=\"ltr\">QA Automation Engineer</bdi>, ופתוח גם לתפקידי <bdi dir=\"ltr\">QA</bdi> <span class=\"nw\">שמשלבים אוטומציה.</span>",
   "contact.email": "אימייל",
   "contact.linkedin": "LinkedIn",
   "contact.github": "GitHub",
