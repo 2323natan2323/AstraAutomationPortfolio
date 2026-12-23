@@ -221,7 +221,7 @@ window.I18N.he = {
   "sk.f.4": "פרטי נוסעים",
   "sk.f.5": "שירותים נלווים",
   "sk.f.6": "בדיקות אינטגרציה עם ספקים",
-  "sk.g.1": "<bdi dir=\"ltr\">SQL</bdi> בסיסי",
+  "sk.g.1": "<bdi dir=\"ltr\">SQL</bdi>",
   "sk.g.2": "<bdi dir=\"ltr\">HTML</bdi> ו-<bdi dir=\"ltr\">CSS</bdi> בסיסי",
   "sk.g.3": "<bdi dir=\"ltr\">Windows</bdi> ו-<bdi dir=\"ltr\">Android</bdi>",
   "sk.g.4": "עברית שפת אם",

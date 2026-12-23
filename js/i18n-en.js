@@ -219,7 +219,7 @@ window.I18N.en = {
   "sk.f.4": "Passenger details",
   "sk.f.5": "Ancillary services",
   "sk.f.6": "Integration testing with suppliers",
-  "sk.g.1": "Basic SQL",
+  "sk.g.1": "SQL",
   "sk.g.2": "Basic HTML and CSS",
   "sk.g.3": "Windows and Android",
   "sk.g.4": "Hebrew, native",

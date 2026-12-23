@@ -163,7 +163,7 @@ try {
     ok(`${l}: hero uses the real portrait inside a cropping frame`, (await pg.locator("#portrait .portrait__frame img").count()) === 1 && (await pg.locator("#portrait .portrait__cap").count()) === 0);
     const all = (await pg.locator("#astra, #project, #demo, #action, #story").allInnerTexts()).join(" ");
     ok(`${l}: ASTRA is never described as flight + hotel or travel booking automation`, !/ASTRA[^.]{0,120}(hotel|מלון)/i.test(all) && !/travel booking|הזמנות נסיעות/.test(all));
-    ok(`${l}: SQL is only claimed at a basic level`, !/advanced SQL|SQL מתקדם|joins|JOIN/i.test(all));
+    ok(`${l}: SQL is not presented as advanced`, !/advanced SQL|SQL מתקדם|joins|JOIN/i.test(all));
     await ctx.close(); }
   for (const l of LANGS) { const ctx = await newCtx(); const pg = await open(ctx, "about", `?lang=${l}`);
     const tx = await pg.locator("main").innerText();
